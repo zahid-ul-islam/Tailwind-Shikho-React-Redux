@@ -174,7 +174,7 @@ const AuthModal: React.FC = () => {
                 {...registerRegisterField("name")}
                 type="text"
                 className="w-full px-4 py-3 bg-gray-800 border border-gray-600 rounded-lg text-white focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/50 transition-all"
-                placeholder="John Doe"
+                placeholder="Enter your name"
               />
               {registerErrors.name && (
                 <p className="text-red-400 text-xs mt-1">
