@@ -14,13 +14,34 @@ dotenv_1.default.config();
 const app = (0, express_1.default)();
 const PORT = process.env.PORT || 5000;
 const MONGODB_URI = process.env.MONGODB_URI ||
-    "mongodb://localhost:27017/tailwind-design-console";
+    "mongodb://localhost:27017/stateflow";
 app.use((0, cors_1.default)({
-    origin: "http://localhost:5173",
+    origin: (origin, callback) => {
+        const allowedOrigins = [
+            "http://localhost:5173",
+            "https://stateflow.vercel.app",
+            process.env.CLIENT_URL,
+        ];
+        // Allow requests with no origin (like mobile apps or curl requests)
+        if (!origin)
+            return callback(null, true);
+        if (allowedOrigins.includes(origin) ||
+            origin.endsWith(".vercel.app") // Allow all Vercel preview URLs
+        ) {
+            callback(null, true);
+        }
+        else {
+            callback(new Error("Not allowed by CORS"));
+        }
+    },
     credentials: true,
 }));
 app.use(express_1.default.json());
 app.use((0, cookie_parser_1.default)());
+// Root Route (Health Check)
+app.get("/", (req, res) => {
+    res.send("Server is running");
+});
 // Routes
 app.use("/api/designs", designs_1.default);
 app.use("/api/auth", auth_1.default);

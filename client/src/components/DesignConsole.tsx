@@ -12,7 +12,7 @@ const DesignConsole: React.FC = () => {
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-12">
             <h1 className="text-5xl font-extrabold tracking-tight sm:text-6xl bg-clip-text text-transparent bg-linear-to-r from-pink-300 via-purple-300 to-indigo-400 drop-shadow-lg">
-              Tailwind Shikho
+              StateFlow
             </h1>
             <p className="mt-4 max-w-2xl text-xl text-gray-200 mx-auto font-light">
               Craft stunning UI components in a 3D-enhanced environment.

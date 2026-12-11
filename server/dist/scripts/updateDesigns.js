@@ -14,7 +14,7 @@ var __importDefault = (this && this.__importDefault) || function (mod) {
 Object.defineProperty(exports, "__esModule", { value: true });
 const mongoose_1 = __importDefault(require("mongoose"));
 // Connection URL - update with your MongoDB connection string
-const MONGODB_URI = process.env.MONGODB_URI || "mongodb://localhost:27017/tailwind-shikho";
+const MONGODB_URI = process.env.MONGODB_URI || "mongodb://localhost:27017/stateflow";
 function updateDesigns() {
     return __awaiter(this, void 0, void 0, function* () {
         try {

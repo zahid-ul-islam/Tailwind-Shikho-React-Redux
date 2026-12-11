@@ -9,9 +9,9 @@ This guide covers how to manually deploy the **Backend to Render** and the **Fro
 1.  **Push your code to GitHub** (Ensure your latest changes are on the `main` branch).
 2.  **Log in to [Render dashboard](https://dashboard.render.com/)**.
 3.  Click **New +** and select **Web Service**.
-4.  Connect your GitHub account and select your repository: `Tailwind-Shikho-React-Redux`.
+4.  Connect your GitHub account and select your repository: `StateFlow`.
 5.  **Configure the Service**:
-    *   **Name**: `shikho-backend` (or any unique name)
+    *   **Name**: `stateflow-backend` (or any unique name)
     *   **Region**: Closest to your users (e.g., Singapore or Frankfurt)
     *   **Branch**: `main`
     *   **Root Directory**: `server` (Important! This tells Render the backend is in the server folder)
@@ -28,7 +28,7 @@ This guide covers how to manually deploy the **Backend to Render** and the **Fro
     *   `CLIENT_URL`: `https://your-frontend-project.vercel.app`
         *   *(You will update this AFTER deploying the frontend)*
 7.  Click **Create Web Service**.
-8.  Wait for the deployment to finish. Copy your new backend URL (e.g., `https://shikho-backend.onrender.com`).
+8.  Wait for the deployment to finish. Copy your new backend URL (e.g., `https://stateflow-backend.onrender.com`).
 
 ---
 
@@ -36,7 +36,7 @@ This guide covers how to manually deploy the **Backend to Render** and the **Fro
 
 1.  **Log in to [Vercel](https://vercel.com/)**.
 2.  Click **Add New...** -> **Project**.
-3.  Import your GitHub repository: `Tailwind-Shikho-React-Redux`.
+3.  Import your GitHub repository: `StateFlow`.
 4.  **Configure Project**:
     *   **Framework Preset**: Vite
     *   **Root Directory**: Click the "Edit" button and select `client`.
@@ -48,14 +48,14 @@ This guide covers how to manually deploy the **Backend to Render** and the **Fro
     *   If your frontend uses any `.env` vars (like `VITE_API_URL`), add them here.
     *   For this project, you will likely need to update your API calls in the code to point to the Render Backend URL instead of `localhost:5000`.
     *   **Recommended**: Update `client/src/store/authSlice.ts` and `designsSlice.ts` to use an environment variable for the base URL.
-        *   Create `VITE_API_URL` = `https://shikho-backend.onrender.com/api`
+        *   Create `VITE_API_URL` = `https://stateflow-backend.onrender.com/api`
 7.  Click **Deploy**.
 
 ---
 
 ## 🔗 Part 3: Final Connection
 
-1.  Once Vercel deploys, copy the **Frontend URL** (e.g., `https://shikho-tailwind.vercel.app`).
+1.  Once Vercel deploys, copy the **Frontend URL** (e.g., `https://stateflow.vercel.app`).
 2.  Go back to **Render Dashboard** -> **Environment Variables**.
 3.  Update (or add) `CLIENT_URL` with your new Vercel URL.
     *   *This ensures CORS (Cross-Origin Resource Sharing) allows your frontend to talk to your backend.*

@@ -2,7 +2,7 @@ import mongoose from "mongoose";
 
 // Connection URL - update with your MongoDB connection string
 const MONGODB_URI =
-  process.env.MONGODB_URI || "mongodb://localhost:27017/tailwind-shikho";
+  process.env.MONGODB_URI || "mongodb://localhost:27017/stateflow";
 
 async function updateDesigns() {
   try {

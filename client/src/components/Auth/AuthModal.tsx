@@ -85,7 +85,7 @@ const AuthModal: React.FC = () => {
         </button>
 
         <h2 className="text-3xl font-bold text-white mb-6 text-center bg-clip-text text-transparent bg-linear-to-r from-pink-300 via-purple-300 to-indigo-400">
-          {isLogin ? "Welcome Back!" : "Join Tailwind Shikho"}
+          {isLogin ? "Welcome Back!" : "Join StateFlow"}
         </h2>
 
         <div className="flex gap-2 mb-6 bg-gray-800/50 p-1 rounded-lg">
